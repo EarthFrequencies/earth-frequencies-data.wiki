@@ -21,3 +21,4 @@ Note, the 'CSV' column indicates whether one of the official data sources has th
 
  - [Finding Air Traffic Frequencies](https://wiki.radioreference.com/index.php/Finding_Air_Traffic_Frequencies)
  - [IEEE Database of Allocations](http://www.classic.grss-ieee.org/frequency_allocations.html)
+ - [National Frequency Allocation Tables](https://www.craf.eu/national-frequency-allocation-tables/)
