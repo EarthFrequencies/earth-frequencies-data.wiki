@@ -1,5 +1,9 @@
 Welcome to the earth-frequencies-data wiki!
 
+## ITU Regions Map
+
+![Chart of ITU Regions](https://www.ic.gc.ca/eic/site/smt-gst.nsf/vwimages/ITUregionchartENG.jpg/$file/ITUregionchartENG.jpg)
+
 ## Frequency Allocations by Country
 
 Below is a list of sources for frequency allocation documents or charts by country. These will need to be eventually added to the project in a suitable format. Other than the ITU regions, please place entries in region code sorting order.
