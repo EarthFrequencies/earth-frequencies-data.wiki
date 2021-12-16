@@ -54,3 +54,6 @@ The current format is:
   }]
 }
 ```
+
+The building of this data is automated through a converter.
+More details on that later.
