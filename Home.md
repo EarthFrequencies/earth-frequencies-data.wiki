@@ -10,8 +10,9 @@ Below is a list of sources for frequency allocation documents or charts by count
 | ITU 1        | ITU Region 1         |     |    |
 | ITU 2        | ITU Region 1         |     |    |
 | ITU 3        | ITU Region 1         |     |    |
-| CA       | Canada         | 2021    |    |
-| US           | United States        |                       |  - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart) <br/> - [FCC Online Table of Frequency Allocations](https://transition.fcc.gov/oet/spectrum/table/fcctable.pdf)|
+| CA       | Canada         | 2018    | - [Canadian Table of Frequency Allocations](https://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/sf10759.html) <br/> - [Canadian Table of Frequency Allocations
+](https://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/h_sf01678.html)   |
+| US           | United States        | 2021                      |  - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart) <br/> - [FCC Online Table of Frequency Allocations](https://transition.fcc.gov/oet/spectrum/table/fcctable.pdf)|
 
 
 ## Other References
