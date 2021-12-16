@@ -5,7 +5,7 @@ Welcome to the earth-frequencies-data wiki!
 Below is a list of sources for frequency allocation documents or charts by country. These will need to be eventually added to the project in a suitable format. Other than the ITU regions, please place entries in region code sorting order.
 
 
-| Region Code  | Region Name          | Latest Version (Year) | Has CSV | Links                    |
+| Region Code  | Region Name          | Latest Version (Year) | CSV | Links                    |
 | ------------ | -------------------- | --------------------- | ------- |------------------------ |
 | ITU 1        | ITU Region 1         |                       |    |    |
 | ITU 2        | ITU Region 1         |     |    |    |
@@ -14,7 +14,7 @@ Below is a list of sources for frequency allocation documents or charts by count
 | EU           | European Union       | 2021 | Yes | - [ECA Table](https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable)
 | US           | United States        | 2021                      |    |  - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart) <br/> - [FCC Online Table of Frequency Allocations](https://transition.fcc.gov/oet/spectrum/table/fcctable.pdf)|
 
-Note, the 'Has CSV' column indicates whether one of the official data sources has the frequency allocations available in a spreadsheet format, such as CSV, TSV or Excel.
+Note, the 'CSV' column indicates whether one of the official data sources has the frequency allocations available in a spreadsheet format, such as CSV, TSV or Excel.
 
 ## Other References
 
