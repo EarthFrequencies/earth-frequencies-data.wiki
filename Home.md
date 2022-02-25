@@ -34,3 +34,4 @@ Note, the 'CSV' column indicates whether one of the official data sources has th
  - [IEEE Database of Allocations](http://www.classic.grss-ieee.org/frequency_allocations.html)
  - [National Frequency Allocation Tables](https://www.craf.eu/national-frequency-allocation-tables/)
  - [ITU Region](https://en.wikipedia.org/wiki/ITU_Region)
+ - [CEPT Members](http://www.ero.dk/588adab6-30ee-4724-ba3a-33be7909832e.W5Doc?frames=no&mid=0A27BE3B-3BBD-45BB-8569-BE6C35C74159&)
