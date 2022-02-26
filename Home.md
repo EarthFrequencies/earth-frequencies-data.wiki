@@ -36,3 +36,4 @@ Note, the 'CSV' column indicates whether one of the official data sources has th
  - [ITU Region](https://en.wikipedia.org/wiki/ITU_Region)
  - [CEPT Members](http://www.ero.dk/588adab6-30ee-4724-ba3a-33be7909832e.W5Doc?frames=no&mid=0A27BE3B-3BBD-45BB-8569-BE6C35C74159&)
  - [Google Earth KMZ files for CQ zones and ITU zones](https://g7vjr.org/2019/08/google-earth-kmz-files-for-cq-zones-and-itu-zones/)
+ - [Countries & Coordinates](https://gist.github.com/tadast/8827699)
