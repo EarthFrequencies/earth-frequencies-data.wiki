@@ -28,6 +28,13 @@ Below is a list of sources for frequency allocation documents or charts by count
 
 Note, the 'CSV' column indicates whether one of the official data sources has the frequency allocations available in a spreadsheet format, such as CSV, TSV or Excel.
 
+## Maps
+
+For eventual use of a world view of a ITU regions
+
+ - [Explorer Based Map](https://visibleearth.nasa.gov/images/147190/explorer-base-map/147191w)
+ - [Google Earth KMZ files for CQ zones and ITU zones](https://g7vjr.org/2019/08/google-earth-kmz-files-for-cq-zones-and-itu-zones/)
+
 ## Other References
 
  - [Finding Air Traffic Frequencies](https://wiki.radioreference.com/index.php/Finding_Air_Traffic_Frequencies)
@@ -35,5 +42,4 @@ Note, the 'CSV' column indicates whether one of the official data sources has th
  - [National Frequency Allocation Tables](https://www.craf.eu/national-frequency-allocation-tables/)
  - [ITU Region](https://en.wikipedia.org/wiki/ITU_Region)
  - [CEPT Members](http://www.ero.dk/588adab6-30ee-4724-ba3a-33be7909832e.W5Doc?frames=no&mid=0A27BE3B-3BBD-45BB-8569-BE6C35C74159&)
- - [Google Earth KMZ files for CQ zones and ITU zones](https://g7vjr.org/2019/08/google-earth-kmz-files-for-cq-zones-and-itu-zones/)
  - [Countries & Coordinates](https://gist.github.com/tadast/8827699)
