@@ -14,6 +14,7 @@ Below is a list of sources for frequency allocation documents or charts by count
 | ITU 1        | ITU Region 1         |                       |    |    |
 | ITU 2        | ITU Region 2         |     |    |    |
 | ITU 3        | ITU Region 3         |     |    |    |
+| AI           | Anguilla             |     |    | [Anguilla Table of Frequency Allocations 88 MHz to 59 GHz](http://www.gov.ai/documents/puc/Anguilla%20Table%20of%20Frequency%20Allocations_Rev5.5_approved%20by%20EXCO_24oct2013.pdf) |
 | AU           | Australia            |     |    | [Australian Radiofrequency Spectrum Plan](https://www.acma.gov.au/australian-radiofrequency-spectrum-plan)   |
 | CA       | Canada         | 2018    |    | - [Canadian Table of Frequency Allocations](https://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/sf10759.html) <br/> - [Canadian Table of Frequency Allocations (Alt)](https://www.ic.gc.ca/eic/site/smt-gst.nsf/eng/h_sf01678.html)   |
 | CN           | China                | 2005 |     | [Table of Radio Frequency Allocations of the Republic of China](https://www.ncc.gov.tw/english/files/07060/92_070605_1.pdf) |
