@@ -20,6 +20,7 @@ Below is a list of sources for frequency allocation documents or charts by count
 | CN           | China                | 2005 |     | [Table of Radio Frequency Allocations of the Republic of China](https://www.ncc.gov.tw/english/files/07060/92_070605_1.pdf) |
 | EU           | European Union       | 2021 | Yes | - [ECA Table](https://efis.cept.org/sitecontent.jsp?sitecontent=ecatable) |
 | JP           | Japan                | 2021 |   | - [Frequency Allocation Table Table-2 (27.5MHz-10000MHz)](https://www.tele.soumu.go.jp/resource/e/search/share/2013/t2.pdf) |
+| PH           | Phillipines          |       |    | [Phillipines 2016 Rev2](https://region7.ntc.gov.ph/images/LawsRulesAndRegulations/Others/NRFAT-2016-Rev-2.pdf) |
 | UK           | United Kingdom       | 2017  |    | [UK Frequency Allocation Table](http://static.ofcom.org.uk/static/spectrum/fat.html) |
 | US           | United States        | 2021  |    |  - [United States Frequency Allocation Chart](https://www.ntia.doc.gov/page/2011/united-states-frequency-allocation-chart) <br/> - [FCC Online Table of Frequency Allocations](https://transition.fcc.gov/oet/spectrum/table/fcctable.pdf)|
 
