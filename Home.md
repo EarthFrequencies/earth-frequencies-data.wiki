@@ -37,6 +37,7 @@ For eventual use of a world view of a ITU regions
  - [Explorer Based Map](https://visibleearth.nasa.gov/images/147190/explorer-base-map/147191w)
  - [Google Earth KMZ files for CQ zones and ITU zones](https://g7vjr.org/2019/08/google-earth-kmz-files-for-cq-zones-and-itu-zones/)
  - [Natural Earth Data – Free GIS Public Domain Data](https://gisgeography.com/natural-earth-data-free-gis-public/)
+ - [Geo countries](https://datahub.io/core/geo-countries) - Country outlines with alpha3 codes
 
 ## Other References
 
