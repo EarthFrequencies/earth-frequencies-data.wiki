@@ -1,1 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Medium_frequency.png/2560px-Medium_frequency.png)
+
+![](https://terasense.com/wp-content/uploads/2019/04/radio-frequency-bands.png)
+
+![](https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2013/11/satellite_frequency_bands/13403191-1-eng-GB/Satellite_frequency_bands_pillars.jpg)
