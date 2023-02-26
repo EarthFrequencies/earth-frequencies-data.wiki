@@ -39,6 +39,11 @@ For eventual use of a world view of a ITU regions
  - [Natural Earth Data – Free GIS Public Domain Data](https://gisgeography.com/natural-earth-data-free-gis-public/)
  - [Geo countries](https://datahub.io/core/geo-countries) - Country outlines with alpha3 codes
 
+## Visualisation
+
+ - [Electromagnetic spectrum](https://www.esa.int/ESA_Multimedia/Images/2020/05/Electromagnetic_spectrum)
+ - [NASA - What are the spectrum band designators and bandwidths?](https://www.nasa.gov/directorates/heo/scan/communications/outreach/funfacts/txt_band_designators.html)\
+
 ## Other References
 
  - [Finding Air Traffic Frequencies](https://wiki.radioreference.com/index.php/Finding_Air_Traffic_Frequencies)
@@ -49,7 +54,7 @@ For eventual use of a world view of a ITU regions
  - [Countries & Coordinates](https://gist.github.com/tadast/8827699)
  - [Countries & Nations by HBR](https://halberdbastion.com/intelligence/countries-nations)
  - [IARU Band Plans](https://www.iaru-r2.org/en/on-the-air/band-plans/)
- - [NASA - What are the spectrum band designators and bandwidths?](https://www.nasa.gov/directorates/heo/scan/communications/outreach/funfacts/txt_band_designators.html)
+ - [Radio Spectrum](https://en.wikipedia.org/wiki/Radio_spectrum)
  - [Canada: Spectrum Management System Data](https://sms-sgs.ic.gc.ca/eic/site/sms-sgs-prod.nsf/eng/h_00010.html)
  - [Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide)
  - [Electromagnetic Spectrum](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
