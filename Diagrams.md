@@ -1,0 +1,1 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Medium_frequency.png/2560px-Medium_frequency.png)
