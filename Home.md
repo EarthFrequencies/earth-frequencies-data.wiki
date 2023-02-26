@@ -51,3 +51,4 @@ For eventual use of a world view of a ITU regions
  - [IARU Band Plans](https://www.iaru-r2.org/en/on-the-air/band-plans/)
  - [NASA - What are the spectrum band designators and bandwidths?](https://www.nasa.gov/directorates/heo/scan/communications/outreach/funfacts/txt_band_designators.html)
  - [Canada: Spectrum Management System Data](https://sms-sgs.ic.gc.ca/eic/site/sms-sgs-prod.nsf/eng/h_00010.html)
+ - [Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide)
