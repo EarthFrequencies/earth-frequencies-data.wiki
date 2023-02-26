@@ -49,3 +49,5 @@ For eventual use of a world view of a ITU regions
  - [Countries & Coordinates](https://gist.github.com/tadast/8827699)
  - [Countries & Nations by HBR](https://halberdbastion.com/intelligence/countries-nations)
  - [IARU Band Plans](https://www.iaru-r2.org/en/on-the-air/band-plans/)
+ - [NASA - What are the spectrum band designators and bandwidths?](https://www.nasa.gov/directorates/heo/scan/communications/outreach/funfacts/txt_band_designators.html)
+   - Interesting for image desisgn
