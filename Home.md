@@ -58,3 +58,4 @@ For eventual use of a world view of a ITU regions
  - [Canada: Spectrum Management System Data](https://sms-sgs.ic.gc.ca/eic/site/sms-sgs-prod.nsf/eng/h_00010.html)
  - [Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide)
  - [Electromagnetic Spectrum](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
+ - [Radio Frequency Bands](https://terasense.com/terahertz-technology/radio-frequency-bands/)
