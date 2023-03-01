@@ -59,4 +59,4 @@ For eventual use of a world view of a ITU regions
  - [Signal Identification Guide](https://www.sigidwiki.com/wiki/Signal_Identification_Guide)
  - [Electromagnetic Spectrum](https://en.wikipedia.org/wiki/Electromagnetic_spectrum)
  - [Radio Frequency Bands](https://terasense.com/terahertz-technology/radio-frequency-bands/)
- - [Band Plans](https://www.iaru-r2.org/en/on-the-air/band-plans/
+ - [Band Plans](https://www.iaru-r2.org/en/on-the-air/band-plans/)
